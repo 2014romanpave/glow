@@ -11,7 +11,7 @@ const post: Post = {
   related: ['airtouch-poznan', 'kare-bob-ksztalt-twarzy'],
   pl: {
     title: 'Jaki blond do karnacji? Ciepły, chłodny czy neutralny odcień — jak dobrać | Blog GLOW',
-    desc: 'Jak rozpoznać podton skóry i dobrać blond: miód, złoto, karmel, beż, perłę albo popielaty. Porady Oli z GLOW Hair Atelier w Poznaniu.',
+    desc: 'Jak rozpoznać podton skóry i dobrać blond: miód, złoto, karmel, beż, perłę albo popiel. Porady Oli z GLOW Hair Atelier w Poznaniu.',
     lead: 'Blond to nie jeden kolor. Miodowy, karmelowy, beżowy i popielaty leżą inaczej na tej samej twarzy, bo skóra ma swój podton — ciepły, chłodny albo neutralny. Na konsultacji w GLOW Hair Atelier na Jeżycach najpierw patrzę na skórę, oczy i brwi, a dopiero potem na zdjęcie z telefonu.',
     body: `## Ciepły, chłodny czy neutralny — jak rozpoznać podton
 
@@ -44,7 +44,7 @@ Neutralna karnacja ma najszerszy wybór, ale nie każdy skrajny odcień.
 
 - Beż, piaskowy blond, miękkie złoto i stonowana perła zwykle leżą dobrze.
 - Możesz przechylić się lekko w ciepło albo w chłód, byle nie w skrajny, żółty mosiądz i nie w szary, zgaszony blond popielaty.
-- Przy neutralnej skórze pomyłka widać szybko: za ciepły blond żółci twarz, za chłodny ją szarzeje. Środek jest tu spokojniejszy niż zdjęcie najjaśniejszego blondu z internetu.
+- Przy neutralnej skórze pomyłkę widać szybko: za ciepły blond żółci twarz, za chłodny ją poszarza. Środek jest tu spokojniejszy niż zdjęcie najjaśniejszego blondu z internetu.
 
 Nazwa z palety nie wystarcza. Beż bywa ciepły albo chłodny, piaskowy blond też. Na konsultacji patrzę, jak ton leży przy Twojej skórze, a nie jak nazywa się na próbce.
 
@@ -62,21 +62,21 @@ Zdjęcie docelowego blondu nie mówi, czy Twoje włosy są w stanie ten kolor un
 
 Ciemna baza, naturalna albo farbowana, zanim stanie się jasnym blondem, przechodzi przez ciepłe etapy: czerwień, miedź, pomarańcz i żółć. Odcień popielaty i perła wyglądają czysto dopiero wtedy, gdy to ciepło da się zneutralizować tonem. Jeśli zatrzymamy się w połowie, blond wyjdzie cieplejszy niż na zdjęciu, nawet gdy karnacja prosi o chłód.
 
-Dlatego pytam wprost, co było na włosach: farba z salonu, farba z drogerii, henna, rozjaśnianie w domu. Farba pudełkowa i henna potrafią podnieść się nierówno. Wolę wiedzieć o tym przed pierwszym pasmem niż tłumaczyć niespodziankę w trakcie.
+Dlatego pytam wprost, co było na włosach: farba z salonu, farba z drogerii, henna, rozjaśnianie w domu. Po farbie pudełkowej i hennie włosy potrafią rozjaśniać się nierówno. Wolę wiedzieć o tym przed pierwszym pasmem niż tłumaczyć niespodziankę w trakcie.
 
-## Dlaczego jaśniej idziemy stopniowo
+## Dlaczego rozjaśniamy stopniowo
 
 Duży skok w jedną wizytę rzadko daje równy, ładny ton. Włosy muszą przejść przez te ciepłe etapy, a przy bardzo ciemnej bazie jedna sesja często zostawia plamy oraz żółty albo rudy odcień, którego samo tonowanie już nie wyrówna.
 
-Spokojniejsza droga wygląda inaczej. Najpierw rozjaśniamy do poziomu, na którym kolor jest równy i już pasuje do karnacji — nawet jeśli jest ciemniejszy niż zdjęcie. Przy kolejnej wizycie, kiedy włosy są w dobrej kondycji, możemy pójść jaśniej albo czyściej. Po drodze często okazuje się, że blond, który już masz, leży lepiej niż ten z fotografii.
+Spokojniejsza droga wygląda inaczej. Najpierw rozjaśniamy do poziomu, na którym kolor jest równy i już pasuje do karnacji — nawet jeśli jest ciemniejszy niż na zdjęciu. Przy kolejnej wizycie, kiedy włosy są w dobrej kondycji, możemy pójść jaśniej albo czyściej. Po drodze często okazuje się, że blond, który już masz, leży lepiej niż ten z fotografii.
 
-Nie obiecuję konkretnej liczby wizyt. Zależy ona od bazy, od tego, co było farbowane, i od tego, jak włosy znoszą rozjaśnianie. Umawiamy kierunek, nie wyścig do najjaśniejszego odcienia.
+Nie obiecuję konkretnej liczby wizyt. Zależy ona od bazy, od tego, co było farbowane, i od tego, jak włosy znoszą rozjaśnianie. Ustalamy kierunek, nie wyścig do najjaśniejszego odcienia.
 
 ## Kiedy lepszy jest miękki blond niż blond na całości
 
 Blond na całości to jeden odcień od nasady po końce. Odrost jest wtedy wyraźniejszy, a cała długość musi być na tyle jasna, żeby ton wyglądał równo.
 
-Miękka koloryzacja — [AirTouch](/blog/airtouch-poznan) albo bardzo drobne rozjaśnienie w stylu babylights — zostawia przy skórze głowy więcej naturalnego koloru. Przejście jest miękkie, a właściwy ton, ciepły, chłodny albo neutralny, kładziemy tam, gdzie widać go przy twarzy: na długościach i w pasmach okalających.
+Miękka koloryzacja — [AirTouch](/blog/airtouch-poznan) albo bardzo drobne rozjaśnienie w stylu babylights — zostawia przy skórze głowy więcej naturalnego koloru. Przejście jest miękkie, a właściwy ton, ciepły, chłodny albo neutralny, kładziemy tam, gdzie widać go przy twarzy: na długościach i w pasmach okalających twarz.
 
 Taką drogę proponuję częściej w kilku sytuacjach.
 
@@ -87,7 +87,7 @@ Taką drogę proponuję częściej w kilku sytuacjach.
 
 Blond na całości ma sens, kiedy zależy Ci na równym odcieniu, a baza jest już wystarczająco jasna albo świadomie wchodzimy w dłuższy plan. Technikę AirTouch opisuję osobno w artykule o [AirTouch w Poznaniu](/blog/airtouch-poznan). Tu ważniejsze jest co innego: ton dobieramy do skóry tak samo, niezależnie od techniki.
 
-Przy krótszym cięciu kolor siedzi bliżej skóry. [Karé i bob](/blog/kare-bob-ksztalt-twarzy) zostawiają blond przy linii żuchwy, więc odcień widać mocniej niż na długich włosach, gdzie część koloru zostaje na plecach. Jeśli myślisz i o cięciu, i o blondzie, ustalamy jedno i drugie na tej samej konsultacji.
+Przy krótszym cięciu kolor siedzi bliżej skóry. [Karé i bob](/blog/kare-bob-ksztalt-twarzy) zostawiają blond przy linii żuchwy, więc odcień widać wyraźniej niż na długich włosach, gdzie część koloru zostaje na plecach. Jeśli myślisz i o cięciu, i o blondzie, ustalamy jedno i drugie na tej samej konsultacji.
 
 ## Jak wygląda konsultacja
 
@@ -101,7 +101,7 @@ Konsultacja w GLOW Hair Atelier na Jeżycach w Poznaniu jest bezpłatna. Nie mus
 
 ## Pytania z konsultacji
 
-Czy mogę wybrać blond tylko ze zdjęcia? Zdjęcie jest początkiem rozmowy, nie receptą. Ten sam odcień wygląda inaczej na innej karnacji i na innej bazie. Dlatego najpierw skóra, potem zdjęcie.
+Czy mogę wybrać blond tylko na podstawie zdjęcia? Zdjęcie jest początkiem rozmowy, nie receptą. Ten sam odcień wygląda inaczej na innej karnacji i na innej bazie. Dlatego najpierw skóra, potem zdjęcie.
 
 Czy popielaty blond pasuje wyłącznie do chłodnej karnacji? Najczęściej tak. Neutralna skóra może unieść delikatny blond popielaty, jeśli nie wpada w szarość. Ciepłej karnacji zwykle lepiej służy miód, złoto, karmel albo ciepły beż.
 
@@ -113,17 +113,17 @@ Jeśli chcesz dobrać blond do swojej karnacji, umów bezpłatną konsultację w
   },
   ua: {
     title: 'Який блонд пасує до вашого кольоротипу: теплий, холодний чи нейтральний | Блог GLOW',
-    desc: 'Як розпізнати підтон шкіри й підібрати блонд: мед, золото, карамель, беж, перлина чи попіл. Поради Олі з GLOW Hair Atelier у Познані.',
-    lead: 'Блонд — це не один колір. Медовий, карамельний, бежевий і попелястий лягають по-різному на тому самому обличчі, бо шкіра має свій підтон: теплий, холодний або нейтральний. На консультації в GLOW Hair Atelier на Єжицях я спочатку дивлюся на шкіру, очі й брови, а вже потім на фото з телефона.',
+    desc: 'Як розпізнати підтон шкіри й підібрати блонд: мед, золото, карамель, беж, перлину чи попіл. Поради Олі з GLOW Hair Atelier у Познані.',
+    lead: 'Блонд — це не один колір. Медовий, карамельний, бежевий і попелястий лягають по-різному на тому самому обличчі, бо шкіра має свій підтон: теплий, холодний або нейтральний. На консультації в GLOW Hair Atelier на Єжицях я спочатку дивлюся на шкіру, очі й брови, а вже потім на фото з телефону.',
     body: `## Теплий, холодний чи нейтральний — як розпізнати підтон
 
 Підтон — це відтінок, який лишається під засмагою і тональним кремом. Він не змінюється так, як змінюється засмага. Для блонду важливий саме він: той самий перлинний відтінок на теплій шкірі може виглядати сірим, а на холодній — чистим.
 
-При денному світлі, без тону, я дивлюся на три речі. Жодна не вирішує все сама, але разом вони дають напрям.
+За денного світла, без тонального крему, я дивлюся на три речі. Жодна не вирішує все сама, але разом вони дають напрям.
 
-- Вени на внутрішньому боці запʼястя. Зеленкуваті або оливкові зазвичай вказують на теплий підтон, сині або фіолетові — на холодний. Якщо видно і зеленуваті, і сині, а сказати, яких більше, важко, підтон найімовірніше нейтральний.
-- Прикраси. Золото, з яким обличчя виглядає рівним, а не втомленим, частіше пасує теплій шкірі. Срібло, біля якого шкіра виглядає свіжо, а не сіро, частіше — холодній. Якщо вам добре і в золоті, і в сріблі, зазвичай ви ближче до нейтрального підтону.
-- Біле й екрю біля обличчя. Чисте біле на теплій шкірі часто підкреслює жовтий або червоний відтінок і виглядає різко. Крем, екрю та слонова кістка зазвичай лягають спокійніше. На холодній шкірі навпаки: біле виглядає чисто, а крем може додати жовтий відтінок, якого в шкірі немає. Нейтральній шкірі пасують і біле, і крем.
+- Вени на внутрішньому боці запʼястя. Зеленуваті або оливкові зазвичай вказують на теплий підтон, сині або фіолетові — на холодний. Якщо видно і зеленуваті, і сині, а сказати, яких більше, важко, підтон найімовірніше нейтральний.
+- Прикраси. Золото, з яким обличчя виглядає відпочилим, а не втомленим, частіше пасує теплій шкірі. Срібло, біля якого шкіра виглядає свіжо, а не сіро, частіше — холодній. Якщо вам добре і в золоті, і в сріблі, зазвичай ви ближче до нейтрального підтону.
+- Біле й екрю біля обличчя. Чисте біле на теплій шкірі часто підкреслює жовтий або червоний відтінок і виглядає різко. Кремовий, екрю та слонова кістка зазвичай лягають спокійніше. На холодній шкірі навпаки: біле виглядає чисто, а кремовий може додати жовтий відтінок, якого в шкірі немає. Нейтральній шкірі пасують і біле, і кремовий.
 
 Світло лампи, свіжа засмага і почервоніння можуть збити кожен із цих тестів. Тому я не обираю відтінок за однією веною в дзеркалі у ванній.
 
@@ -140,7 +140,7 @@ Jeśli chcesz dobrać blond do swojej karnacji, umów bezpłatną konsultację w
 
 - Перлинний і попелястий очищають колір і не додають золота, якого в шкірі немає.
 - Пісочний блонд буває і холодним, і теплим. На холодній шкірі я лишаю в ньому рожеву або бежеву ноту, не жовту.
-- Золотистий і виразно медовий на холодній шкірі легко виглядають жовтими, ніби тонування не дійшло до кінця. Це не поганий блонд, а блонд з іншим підтоном, ніж шкіра.
+- Золотистий і виразно медовий на холодній шкірі легко виглядають жовтими, ніби тонування не дійшло до кінця. Це не поганий блонд, а блонд з іншим підтоном, ніж у шкіри.
 
 Нейтральна шкіра має найширший вибір, але не кожен крайній відтінок.
 
@@ -148,13 +148,13 @@ Jeśli chcesz dobrać blond do swojej karnacji, umów bezpłatną konsultację w
 - Можна злегка схилитися в тепло або в холод, лише не в різку жовтизну і не в сірий, тьмяний попіл.
 - На нейтральній шкірі помилку видно швидко: занадто теплий блонд жовтить обличчя, занадто холодний робить його сірим. Середина тут спокійніша, ніж фото найсвітлішого блонду з інтернету.
 
-Назви з палітри замало. Беж буває теплим і холодним, пісочний блонд теж. На консультації я дивлюся, як тон лягає біля вашої шкіри, а не як він підписаний на палітрі.
+Самої назви з палітри замало. Беж буває теплим і холодним, пісочний блонд теж. На консультації я дивлюся, як тон лягає біля вашої шкіри, а не як він підписаний на палітрі.
 
 ## Очі й брови теж мають значення
 
 Підтон шкіри — перший, але очі й брови стоять одразу біля кольору, тож я їх не пропускаю.
 
-Теплі очі — карі, медово-карі, горіхові — зазвичай добре виглядають біля золота, меду й карамелі. Холодні — блакитні, сірі, холодна зелень — часто добре виглядають із перлиною й попелом. Це підказка, не правило. Якщо очі холодні, а шкіра тепла, я все одно не кладу сірий блонд лише тому, що райдужка блакитна. Шкіра — більша площина, і саме з нею колір або збігається, або сперечається.
+Теплі очі — карі, медово-карі, горіхові — зазвичай добре виглядають біля золота, меду й карамелі. Холодні — блакитні, сірі, холодна зелень — часто добре виглядають із перлиною й попелом. Це підказка, не правило. Якщо очі холодні, а шкіра тепла, я все одно не кладу сірий блонд лише тому, що райдужка блакитна. Шкіра — більша площина, і саме з нею колір або гармоніює, або конфліктує.
 
 Брови — це рамка. Темні теплі брови біля дуже світлого холодного блонду дають сильний контраст. Іноді саме цього й хочуть. Частіше хочеться, щоб блонд і далі був повʼязаний з обличчям. Я кажу про це до освітлення, поки ще можна обрати мʼякший відтінок, а не тоді, коли колір уже на волоссі.
 
@@ -164,13 +164,13 @@ Jeśli chcesz dobrać blond do swojej karnacji, umów bezpłatną konsultację w
 
 Темна база, натуральна чи фарбована, перш ніж стати світлим блондом, проходить теплі етапи: червоне, мідне, помаранчеве й жовте. Попіл і перлина виглядають чисто лише тоді, коли це тепло вдається нейтралізувати тоном. Якщо зупинитися на півдорозі, блонд вийде теплішим, ніж на фото, навіть коли шкірі потрібен холодніший тон.
 
-Тому я прямо питаю, що було на волоссі: фарба із салону, фарба з магазину, хна, домашнє освітлення. Фарба з коробки і хна можуть освітлитися нерівно. Краще знати про це до першого пасма, ніж пояснювати несподіванку вже в процесі.
+Тому я прямо питаю, що було на волоссі: фарба із салону, фарба з магазину, хна, домашнє освітлення. Після фарби з коробки чи хни волосся може освітлюватися нерівно. Краще знати про це до першого пасма, ніж пояснювати несподіванку вже в процесі.
 
-## Чому світлішаємо поступово
+## Чому освітлюємо поступово
 
 Великий стрибок за один візит рідко дає рівний, гарний тон. Волосся має пройти ці теплі етапи, а на дуже темній базі одна сесія часто лишає плями і жовтий або рудий відтінок, який саме тонування вже не вирівняє.
 
-Спокійніший шлях інший. Спочатку освітлюємо до рівня, на якому колір рівний і вже пасує до шкіри, — навіть якщо він темніший за фото. На наступному візиті, коли волосся в доброму стані, можна піти світліше або чистіше. Нерідко виявляється, що блонд, який уже є, пасує краще, ніж той, що на фотографії.
+Спокійніший шлях інший. Спочатку освітлюємо до рівня, на якому колір рівний і вже пасує до шкіри, — навіть якщо він темніший, ніж на фото. На наступному візиті, коли волосся в доброму стані, можна піти світліше або чистіше. Нерідко виявляється, що блонд, який уже є, пасує краще, ніж той, що на фотографії.
 
 Конкретної кількості візитів я не обіцяю. Вона залежить від бази, від того, що вже фарбували, і від того, як волосся переносить освітлення. Домовляємося про напрям, а не про гонитву за найсвітлішим відтінком.
 
@@ -184,10 +184,10 @@ Jeśli chcesz dobrać blond do swojej karnacji, umów bezpłatną konsultację w
 
 - База темна, і світлий блонд на всій довжині означав би великий стрибок.
 - Хочеться зміни, але не різкої межі біля коренів.
-- Ви ще не впевнені, який блонд ваш, і хочемо спочатку побачити тон біля обличчя.
+- Ви ще не впевнені, який блонд ваш, і ми хочемо спочатку побачити тон біля обличчя.
 - Волосся вже освітлювали, і немає сенсу повторювати ту саму роботу на всій довжині.
 
-Блонд на всій довжині має сенс, коли вам потрібен рівний відтінок, а база вже достатньо світла або ми свідомо йдемо в довший план. Техніку AirTouch я окремо описую в статті про [AirTouch у Познані](/ua/blog/airtouch-poznan). Тут важливіше інше: тон до шкіри добираємо так само, незалежно від техніки.
+Блонд на всій довжині має сенс, коли вам потрібен рівний відтінок, а база вже достатньо світла або ми свідомо йдемо в довший план. Техніку AirTouch я окремо описую в статті про [AirTouch у Познані](/ua/blog/airtouch-poznan). Тут важливіше інше: тон добираємо до шкіри так само, незалежно від техніки.
 
 На короткій стрижці колір опиняється ближче до шкіри. [Каре і боб](/ua/blog/kare-bob-ksztalt-twarzy) лишають блонд біля лінії щелепи, тож відтінок помітніший, ніж на довгому волоссі, де частина кольору лишається на спині. Якщо думаєте і про стрижку, і про блонд, обидва питання вирішуємо на тій самій консультації.
 
