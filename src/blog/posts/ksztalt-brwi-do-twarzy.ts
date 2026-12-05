@@ -7,6 +7,7 @@ const post: Post = {
   cover: '/img/blog/ksztalt-brwi-card.webp',
   coverBase: '/img/blog/ksztalt-brwi',
   ogImage: '/img/blog/ksztalt-brwi-og.jpg',
+  coverPosition: 'object-top',
   coverAlt: {
     pl: 'Naturalny kształt brwi dopasowany do twarzy — stylizacja brwi, GLOW Hair Atelier Poznań',
     ua: 'Природна форма брів, підібрана до обличчя — стилізація брів, GLOW Hair Atelier Познань',

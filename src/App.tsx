@@ -668,13 +668,14 @@ function HomeBlog({ lang }: { lang: Lang }) {
 
 function CoverPic({ p, wide, alt, cls, eager }: { p: Post; wide: boolean; alt: string; cls: string; eager?: boolean }) {
   const b = p.coverBase;
-  if (!b) return <img src={p.cover} alt={alt} loading={eager ? undefined : 'lazy'} fetchPriority={eager ? 'high' : undefined} className={cls} />;
+  const frame = p.coverPosition ? `${cls} ${p.coverPosition}` : cls;
+  if (!b) return <img src={p.cover} alt={alt} loading={eager ? undefined : 'lazy'} fetchPriority={eager ? 'high' : undefined} className={frame} />;
   const s = (k: string, x: string) => `${b}-${k}.${x}`;
   return <picture className="block h-full w-full">
     {wide && <source media="(min-width: 768px)" type="image/avif" srcSet={s('wide', 'avif')} />}
     {wide && <source media="(min-width: 768px)" type="image/webp" srcSet={s('wide', 'webp')} />}
     <source type="image/avif" srcSet={s(wide ? 'mid' : 'card', 'avif')} />
-    <img src={s(wide ? 'mid' : 'card', 'webp')} alt={alt} loading={eager ? undefined : 'lazy'} fetchPriority={eager ? 'high' : undefined} decoding="async" className={cls} />
+    <img src={s(wide ? 'mid' : 'card', 'webp')} alt={alt} loading={eager ? undefined : 'lazy'} fetchPriority={eager ? 'high' : undefined} decoding="async" className={frame} />
   </picture>;
 }
 
