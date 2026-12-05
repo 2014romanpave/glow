@@ -14,7 +14,7 @@ const post: Post = {
   related: ['laminacja-brwi-rzes-po-zabiegu', 'kare-bob-ksztalt-twarzy'],
   pl: {
     title: 'Kształt brwi do twarzy — jak go dobrać | Blog GLOW',
-    desc: 'Jak dobrać kształt brwi do owalnej, okrągłej, kwadratowej, w kształcie serca i podłużnej twarzy. Porady Wiktorii z GLOW Hair Atelier w Poznaniu.',
+    desc: 'Jak dobrać kształt brwi do twarzy owalnej, okrągłej, kwadratowej, w kształcie serca i podłużnej. Porady Wiktorii z GLOW Hair Atelier w Poznaniu.',
     lead: 'Kształt brwi nie jest ozdobą doklejoną do twarzy. To linia, która albo porządkuje rysy, albo z nimi walczy. Na konsultacji w GLOW Hair Atelier na Jeżycach najpierw czytam twarz, a dopiero potem sięgam po pęsetę.',
     body: `## Jak czytam twarz, zanim dotknę brwi
 
@@ -26,7 +26,7 @@ Naturalna brew ma swój początek, łuk i koniec. Nie rysuję ich na oko i nie k
 - Na odstęp między brwiami patrzę razem z rozstawem oczu. Przy blisko osadzonych oczach nie zbliżam początków do siebie. Przy szeroko rozstawionych nie odsuwam ich jeszcze dalej.
 - Wysokość czoła też ma znaczenie. Wysokie czoło lepiej wygląda z brwią, która zaczyna się nieco niżej i ma spokojniejszy łuk. Niskie czoło lepiej wygląda, kiedy brew nie schodzi zbyt nisko na powiekę.
 
-Te linie są punktem wyjścia. Potem patrzę, jak brew leży na kości, gdzie są przerzedzenia i w którą stronę włoski rosną same. Kształt, który ten wzrost ignoruje, trzeba codziennie rysować od nowa.
+Te linie są punktem wyjścia. Potem patrzę, jak brew leży na kości, gdzie są przerzedzenia i w którą stronę włoski rosną same. Kształt, który ignoruje ten wzrost, trzeba codziennie rysować od nowa.
 
 ## Który kształt do której twarzy
 
@@ -58,7 +58,7 @@ O tym, jak brew pracuje w makijażu ślubnym, pisałam w artykule o [makijażu �
 - Za cienka brew. Kiedy zostaje sama kreska, twarz traci ramę i wygląda starzej niż jest. Taka brew długo odrasta, więc na wizycie wolę zdjąć mniej.
 - Za wysoki łuk. Brew „zdziwiona” unosi powiekę sztucznie i często nie zgadza się z kością. Łuk ma wynikać z twarzy, nie z podnoszenia linii do góry.
 - Ogon skierowany w dół. Końcówka, która opada na skroń, ściąga oko i daje smutny wyraz, nawet gdy reszta brwi jest równa.
-- Rysowanie ponad naturalną linią. Kredka albo cień położone nad włoskami, a nie w nich, dają drugą brew. Najpierw układam to, co rośnie, i dopiero uzupełniam przerwy.
+- Rysowanie ponad naturalną linią. Kredka albo cień położony nad włoskami, a nie w nich, daje drugą brew. Najpierw układam to, co rośnie, i dopiero uzupełniam przerwy.
 - Kopia trendu. Prosta brew „bez łuku”, bardzo ostry łuk albo jednakowa grubość u każdej klientki wyglądają dobrze na jednej twarzy i obco na drugiej. Trend jest inspiracją, nie miarą.
 
 ## Jak wygląda wizyta u mnie
@@ -71,7 +71,7 @@ Na Jeżycach stylizacja brwi zaczyna się od rozmowy, nie od pęsety.
 - Farbowanie: kiedy włoski są jasne i giną na skórze, kolor je porządkuje. Ton dobieram do włosów i do skóry, nie do najciemniejszej kredki w zestawie.
 - Laminacja brwi: ma sens, kiedy włoski rosną w dół albo w różne strony i chcesz, żeby trzymały kierunek przez kilka tygodni. Łączę ją z regulacją. Nie jest potrzebna przy każdej brwi. Jeśli włoski już leżą dobrze, zostawiam je w spokoju i porządkuję sam kształt.
 
-Po laminacji przez pierwsze dni obowiązują konkretne zasady — opisałam je w artykule o [pielęgnacji po laminacji brwi i rzęs](/blog/laminacja-brwi-rzes-po-zabiegu). Jeśli planujesz laminację przed wyjściem albo przed makijażem, umawiam ją z zapasem, nie w przeddzień.
+Po laminacji przez pierwsze dni obowiązują konkretne zasady — opisałam je w artykule o [pielęgnacji po laminacji brwi i rzęs](/blog/laminacja-brwi-rzes-po-zabiegu). Jeśli planujesz laminację przed wyjściem albo przed makijażem, umawiam ją z zapasem, nie dzień wcześniej.
 
 ## Między wizytami, w domu
 
@@ -102,11 +102,11 @@ Jeśli chcesz dobrać kształt brwi do swojej twarzy, umów bezpłatną konsulta
 
 Натуральна брова має свій початок, вигин і хвіст. Я не малюю їх на око і не копіюю форму з фото в телефоні. Точки беру з обличчя, яке бачу перед собою.
 
-- Початок брови ставлю на лінії від крила носа до внутрішнього кутика ока. Брови, поставлені занадто близько, закривають погляд, а поставлені занадто далеко — розʼєднують риси.
+- Початок брови ставлю на лінії від крила носа до внутрішнього кутика ока. Брови, поставлені занадто близько, закривають погляд, а поставлені занадто далеко — розсувають риси.
 - Найвища точка вигину — приблизно там, де лінія від крила носа проходить через зовнішній край райдужки. Це орієнтир, не шаблон: висоту вигину я все одно підганяю під повіку і під те, як брова росла.
 - Хвіст веду в бік лінії від крила носа через зовнішній кутик ока. Кінчик має закінчуватися на цій лінії або одразу біля неї — не спадати на скроню і не обриватися зарано.
 - На відстань між бровами дивлюся разом із посадкою очей. Якщо очі посаджені близько, не зводжу початки ще ближче. Якщо широко — не розсовую їх іще далі.
-- Висота лоба теж має значення. Високому чолу спокійніше з бровою, яка починається трохи нижче і має мʼякший вигин. Низькому чолу краще, коли брова не сідає надто низько на повіку.
+- Висота чола теж має значення. Високому чолу спокійніше з бровою, яка починається трохи нижче і має мʼякший вигин. Низькому чолу краще, коли брова не сідає надто низько на повіку.
 
 Ці лінії — точка відліку. Далі я дивлюся, як брова лежить на кістці, де є прогалини і в який бік волосинки ростуть самі. Форму, яка ігнорує цей ріст, щодня доводиться малювати заново.
 
@@ -114,19 +114,19 @@ Jeśli chcesz dobrać kształt brwi do swojej twarzy, umów bezpłatną konsulta
 
 Це не таблиця, яку можна прикласти до дзеркала і закінчити. Це напрям, у якому я йду на візиті.
 
-- Овальне обличчя: пропорції вже врівноважені, тож брова може бути мʼякою, з лагідним вигином і хвостом, який не тягне око вниз. Я не додаю тут гострого високого вигину лише тому, що він зараз у тренді.
+- Овальне обличчя: пропорції вже врівноважені, тож брова може бути мʼякою, з плавним вигином і хвостом, який не тягне око вниз. Я не додаю тут гострого високого вигину лише тому, що він зараз у тренді.
 - Кругле обличчя: допомагає вигин трохи вищий і виразніший, із хвостом, який закінчується чітко, а не спадає. Надто пряма товста риска підкреслює ширину. Надто тонка брова губить обличчя.
 - Квадратне й кутасте обличчя: щелепа і чоло вже мають свою геометрію. Мʼякший вигин і злегка заокруглений початок помʼякшують риси. Гострий намальований кут у вигині повторює кути обличчя, тож обличчя виглядає жорсткіше.
 - Обличчя-серце: чоло ширше за підборіддя. Тут пасує нижчий, спокійніший вигин, а хвіст не піднімається високо на скроню. Надто високий вигин ще дужче відкриває верх обличчя.
-- Видовжене обличчя: я не піднімаю вигин високо, бо це додатково видовжує чоло. Краще лягає більш горизонтальна брова, з лагідним зламом і хвостом, проведеним убік, а не вгору.
+- Видовжене обличчя: я не піднімаю вигин високо, бо це додатково видовжує чоло. Краще лягає більш горизонтальна брова, з плавним зламом і хвостом, проведеним убік, а не вгору.
 
 Ту саму логіку — спочатку пропорції, потім форма — Оля описує, коли підбирає стрижку, у статті про [каре і боб-каре до форми обличчя](/ua/blog/kare-bob-ksztalt-twarzy). З бровами принцип схожий: форма впорядковує риси і не перебиває їх.
 
 ## Товщина і колір
 
-Товщину беру з рис, не з тренду. Дрібне обличчя, тонке волосся і делікатна повіка зазвичай краще виглядають із бровою, у якій видно волосинку, але яка не є самою рискою. Міцнішій щелепі, густому волоссю і виразним очам пасує повніша брова. Я не проріджую брови «для легкості», якщо обличчю потрібна рамка.
+Товщину беру з рис, не з тренду. Дрібне обличчя, тонке волосся і ніжна повіка зазвичай краще виглядають із бровою, у якій видно волосинку, але яка не є самою рискою. Міцнішій щелепі, густому волоссю і виразним очам пасує повніша брова. Я не проріджую брови «для легкості», якщо обличчю потрібна рамка.
 
-Колір має сидіти поруч із волоссям і шкірою, а не поруч із фото з інтернету.
+Колір має пасувати до волосся і шкіри, а не до фото з інтернету.
 
 - Темне волосся: брова може бути на тон світліша за волосся біля кореня, щоб над очима не зʼявилися дві чорні риски.
 - Блонд і світло-коричневе волосся: надто світла брова зникає, надто графітова виглядає наклеєною. Лишаю теплий або холодний тон відповідно до шкіри й кольору волосся.
@@ -139,9 +139,9 @@ Jeśli chcesz dobrać kształt brwi do swojej twarzy, umów bezpłatną konsulta
 
 - Надто тонка брова. Коли лишається сама риска, обличчя втрачає рамку і виглядає старшим, ніж є. Щоб така брова відросла, потрібен час, тож на візиті я волію зняти менше.
 - Надто високий вигин. «Здивована» брова штучно піднімає повіку і часто не збігається з кісткою. Вигин має виходити з обличчя, а не з піднятої догори лінії.
-- Хвіст, спрямований униз. Кінчик, який спадає на скроню, стягує око і робить сумний вираз, навіть якщо решта брови рівна.
-- Малювання поверх натуральної лінії. Олівець або тіні, покладені над волосинками, а не в них, дають другу брову. Спочатку вкладаю те, що росте, і лише тоді заповнюю прогалини.
-- Копія тренду. Пряма брова «без вигину», дуже гострий вигин або однакова товщина в кожної клієнтки добре виглядають на одному обличчі і чужо на іншому. Тренд — це натхнення, не мірка.
+- Хвіст, спрямований униз. Кінчик, який спадає на скроню, стягує око і надає сумного виразу, навіть якщо решта брови рівна.
+- Малювання поверх натуральної лінії. Олівець або тіні, нанесені над волосинками, а не в них, дають другу брову. Спочатку вкладаю те, що росте, і лише тоді заповнюю прогалини.
+- Копія тренду. Пряма брова «без вигину», дуже гострий вигин або однакова товщина в кожної клієнтки добре виглядають на одному обличчі і неприродно на іншому. Тренд — це натхнення, не мірка.
 
 ## Як проходить візит у мене
 
@@ -170,9 +170,9 @@ Jeśli chcesz dobrać kształt brwi do swojej twarzy, umów bezpłatną konsulta
 
 Чи можна прийти з уже скоригованими бровами? Можна, але тоді в мене менше волосинок, з яких можна зібрати форму. Якщо є змога зачекати кілька тижнів, приходьте з відростанням. Так легше побачити натуральну лінію.
 
-Чи замінює ламінування корекцію? Ні. Ламінування вкладає напрямок волосинки. Форму — початок, вигин, хвіст і те, що виростає за лінію — я все одно збираю корекцією. Часто поєдную одне з одним, але це дві різні речі.
+Чи замінює ламінування корекцію? Ні. Ламінування укладає волосинку в потрібному напрямку. Форму — початок, вигин, хвіст і те, що виростає за лінію — я все одно збираю корекцією. Часто поєдную одне з одним, але це дві різні речі.
 
-Чи потрібне фарбування при світлих волосинках? Часто так, бо світла волосинка губиться на шкірі і брова виглядає рідшою, ніж є. Тон добираю біля обличчя, не «на запас темніше».
+Чи потрібне фарбування при світлих волосинках? Часто так, бо світла волосинка губиться на шкірі, і брова виглядає рідшою, ніж є. Тон добираю біля обличчя, не «на запас темніше».
 
 Якщо хочете підібрати форму брів до свого обличчя, запишіться на безкоштовну консультацію в GLOW Hair Atelier на Єжицях. Час візиту обираєте через Booksy. На місці я побачу лінію брів, посадку очей і те, як ростуть волосинки — перш ніж щось зніму.`,
   },
