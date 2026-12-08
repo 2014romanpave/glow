@@ -4,13 +4,13 @@ const post: Post = {
   slug: 'ksztalt-brwi-do-twarzy',
   date: '2026-12-05',
   author: 'wiktoria',
-  cover: '/img/blog/ksztalt-brwi-card.webp',
-  coverBase: '/img/blog/ksztalt-brwi',
-  ogImage: '/img/blog/ksztalt-brwi-og.jpg',
-  coverPosition: 'object-top',
+  cover: '/img/blog/ksztalt-brwi-2-card.webp',
+  coverBase: '/img/blog/ksztalt-brwi-2',
+  ogImage: '/img/blog/ksztalt-brwi-2-og.jpg',
+  coverPosition: 'object-bottom',
   coverAlt: {
-    pl: 'Naturalny kształt brwi dopasowany do twarzy — stylizacja brwi, GLOW Hair Atelier Poznań',
-    ua: 'Природна форма брів, підібрана до обличчя — стилізація брів, GLOW Hair Atelier Познань',
+    pl: 'Stylizacja brwi i makijaż Wiktorii — GLOW Hair Atelier Poznań',
+    ua: 'Стилізація брів і макіяж Вікторії — GLOW Hair Atelier Познань',
   },
   related: ['laminacja-brwi-rzes-po-zabiegu', 'kare-bob-ksztalt-twarzy'],
   pl: {
@@ -21,7 +21,10 @@ const post: Post = {
 
 Naturalna brew ma swój początek, łuk i koniec. Nie rysuję ich na oko i nie kopiuję kształtu ze zdjęcia w telefonie. Punkty biorę z twarzy, którą mam przed sobą.
 
-- Początek brwi ustawiam na linii od skrzydełka nosa do wewnętrznego kącika oka. Brwi ustawione za blisko siebie zamykają spojrzenie, a ustawione za daleko rozsuwają rysy.
+Początek brwi wyznaczamy na linii pionowej poprowadzonej od zagłębienia przy skrzydełku nosa (w miejscu, gdzie nos się rozszerza). Linia ta nie przebiega przez wewnętrzny kącik oka.
+
+Brwi ustawione zbyt blisko siebie mogą optycznie zwężać spojrzenie, natomiast zbyt szeroki odstęp między nimi może sprawiać wrażenie nadmiernego rozsunięcia rysów twarzy.
+
 - Najwyższy punkt łuku wypada mniej więcej tam, gdzie linia od skrzydełka nosa przechodzi przez zewnętrzną krawędź tęczówki. To wskazówka, nie szablon: wysokość łuku i tak dopasowuję do powieki i do tego, jak brew rosła.
 - Koniec brwi prowadzę w stronę linii od skrzydełka nosa przez zewnętrzny kącik oka. Ogon ma kończyć się na tej linii albo tuż przy niej — nie opadać na skroń i nie urywać się za wcześnie.
 - Na odstęp między brwiami patrzę razem z rozstawem oczu. Przy blisko osadzonych oczach nie zbliżam początków do siebie. Przy szeroko rozstawionych nie odsuwam ich jeszcze dalej.
@@ -103,7 +106,10 @@ Jeśli chcesz dobrać kształt brwi do swojej twarzy, umów bezpłatną konsulta
 
 Натуральна брова має свій початок, вигин і хвіст. Я не малюю їх на око і не копіюю форму з фото в телефоні. Точки беру з обличчя, яке бачу перед собою.
 
-- Початок брови ставлю на лінії від крила носа до внутрішнього кутика ока. Брови, поставлені занадто близько, закривають погляд, а поставлені занадто далеко — розсувають риси.
+Початок брови визначаємо на вертикальній лінії, проведеній від заглиблення біля крила носа (у місці, де ніс розширюється). Ця лінія не проходить через внутрішній куточок ока.
+
+Брови, розташовані надто близько одна до одної, можуть оптично звужувати погляд, а надто широка відстань між ними може створювати враження надмірно розставлених рис обличчя.
+
 - Найвища точка вигину — приблизно там, де лінія від крила носа проходить через зовнішній край райдужки. Це орієнтир, не шаблон: висоту вигину я все одно підганяю під повіку і під те, як брова росла.
 - Хвіст веду в бік лінії від крила носа через зовнішній кутик ока. Кінчик має закінчуватися на цій лінії або одразу біля неї — не спадати на скроню і не обриватися зарано.
 - На відстань між бровами дивлюся разом із посадкою очей. Якщо очі посаджені близько, не зводжу початки ще ближче. Якщо широко — не розсовую їх іще далі.
