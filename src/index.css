@@ -47,8 +47,9 @@ img.incoming { clip-path: inset(100% 0 0 0); transform: scale(1.08); transition:
 img.incoming.go { clip-path: inset(0 0 0 0); transform: scale(1); }
 
 /* load fly-in + scroll reveal (only when JS is on) */
-.js .fly { opacity: 0; transform: translateY(28px); }
-.js.in .fly { opacity: 1; transform: none; transition: opacity .6s var(--ez) var(--d, 0ms), transform .6s var(--ez) var(--d, 0ms); }
+.js .fly:not(.lcp) { opacity: 0; transform: translateY(28px); }
+.js.in .fly:not(.lcp) { opacity: 1; transform: none; transition: opacity .6s var(--ez) var(--d, 0ms), transform .6s var(--ez) var(--d, 0ms); }
+.lcp { opacity: 1; transform: none; }
 .js .thumb.mg.fly { transform: translateY(40px) scale(.85); }
 .js.in .thumb.mg.fly { transform: translate(var(--mx, 0px), var(--my, 0px)); transition: opacity .7s var(--ez) var(--d), transform .9s var(--ez) var(--d); }
 .js.in.settled .thumb.mg.fly { transition: transform .8s var(--ez); }

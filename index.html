@@ -15,18 +15,15 @@ html.pre-show #pre{display:flex;opacity:1;pointer-events:auto}html.pre-show.pre-
     <script>(function(){var d=document.documentElement,done=false,t0=Date.now();
       function ready(){if(done)return;done=true;if(!d.classList.contains('pre-show'))return;d.classList.add('pre-out');setTimeout(function(){d.classList.remove('pre-show','pre-out')},550)}
       window.__preDone=ready;
-      setTimeout(function(){if(!done)d.classList.add('pre-show')},400);
       setTimeout(ready,4000);
       document.addEventListener('DOMContentLoaded',function(){        var img=document.querySelector('[data-feature]')||document.querySelector('main img');
         if(!img||img.complete)ready();else{img.addEventListener('load',ready);img.addEventListener('error',ready)}});
     })()</script>
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
-    <link rel="preload" href="/fonts/playfair.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin />
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K3BG0PBJGH"></script>
-    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-K3BG0PBJGH');
-    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9C4GBPT');</script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','G-K3BG0PBJGH');
+    addEventListener('load',function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-K3BG0PBJGH';document.head.appendChild(s);
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-M9C4GBPT');});</script>
   </head>
   <body>
     <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M9C4GBPT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>

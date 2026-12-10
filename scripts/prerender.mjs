@@ -3,7 +3,14 @@ import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 const dist = path.resolve('dist');
 const { render, render404, POSTS, AUTHORS, postPath, DICT, LANGS, HTML_LANG, SITE_URL, PAGES, C, RATING, BOOKSY, meta, path: p } = await import(pathToFileURL(path.resolve('dist-ssr/entry-server.js')).href);
-const tpl = fs.readFileSync(path.join(dist, 'index.html'), 'utf8');
+const tpl = fs.readFileSync(path.join(dist, 'index.html'), 'utf8').replaceAll('<script type="module"', '<script type="module" fetchpriority="low"');
+const HERO_PRELOAD = `<link rel="preload" as="image" fetchpriority="high" type="image/avif" imagesrcset="/img/coloring/airtouch-800.avif 800w, /img/coloring/airtouch.avif 961w" imagesizes="(min-width: 768px) min(28vw, 560px), calc(100vw - 40px)" />`;
+function preloadCover(post) {
+  const b = post.coverBase;
+  if (!b) return `<link rel="preload" as="image" href="${post.cover}" fetchpriority="high" />`;
+  return `<link rel="preload" as="image" href="${b}-mid.avif" type="image/avif" fetchpriority="high" media="(max-width: 767px)" />
+    <link rel="preload" as="image" href="${b}-wide.avif" type="image/avif" fetchpriority="high" media="(min-width: 768px)" />`;
+}
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const url = (l, pg) => SITE_URL + (p(l, pg) === '/' ? '/' : p(l, pg));
 const OG = { pl: 'pl_PL', ua: 'uk_UA' };
@@ -31,7 +38,9 @@ function ld(lang, pg) {
 }
 function head(lang, pg) {
   const m = meta(lang, pg), u = url(lang, pg);
-  return `<title>${esc(m.title)}</title>
+  const lcp = pg === 'home' ? HERO_PRELOAD : pg === 'blog' && POSTS[0] ? preloadCover(POSTS[0]) : '';
+  return `${lcp}
+    <title>${esc(m.title)}</title>
     <meta name="description" content="${esc(m.desc)}" />
     <link rel="canonical" href="${u}" />
     ${LANGS.map((l) => `<link rel="alternate" hreflang="${HTML_LANG[l]}" href="${url(l, pg)}" />`).join('\n    ')}
@@ -61,7 +70,8 @@ for (const post of POSTS) for (const l of LANGS) {
     mainEntityOfPage: u, url: u, author: { '@type': 'Person', name: a.name[l] + ' — ' + C.name, jobTitle: a.role[l], worksFor: { '@id': `${SITE_URL}/#salon` }, url: a.booksy, ...(a.img ? { image: SITE_URL + a.img + '.jpg' } : {}) },
     publisher: { '@type': 'Organization', name: C.name, logo: { '@type': 'ImageObject', url: `${SITE_URL}/img/logo.webp` } } };
   const crumbs = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: C.name, item: url(l, 'home') }, { '@type': 'ListItem', position: 2, name: 'Blog', item: url(l, 'blog') }, { '@type': 'ListItem', position: 3, name: t.title.split(' | ')[0], item: u }] };
-  const hd = `<title>${esc(t.title)}</title>
+  const hd = `${preloadCover(post)}
+    <title>${esc(t.title)}</title>
     <meta name="description" content="${esc(t.desc)}" />
     <link rel="canonical" href="${u}" />
     ${LANGS.map((x) => `<link rel="alternate" hreflang="${HTML_LANG[x]}" href="${postUrl(x, post.slug)}" />`).join('\n    ')}
