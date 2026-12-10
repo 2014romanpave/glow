@@ -52,11 +52,15 @@ export function startFx() {
     btn.classList.add('is-active');
     current = src;
     const box = feat.parentElement!;
+    const commit = (url: string) => {
+      if (box.tagName === 'PICTURE') box.querySelectorAll('source').forEach((el) => el.remove());
+      feat.removeAttribute('srcset'); feat.removeAttribute('sizes'); feat.src = url;
+    };
     const img = new Image();
     img.src = src; img.alt = feat.alt; img.className = 'absolute inset-0 h-full w-full object-cover ' + (soft ? 'xfade' : 'incoming');
-    if (reduce) { feat.src = src; return; }
+    if (reduce) { commit(src); return; }
     busy = true;
-    const go = () => { box.appendChild(img); requestAnimationFrame(() => requestAnimationFrame(() => img.classList.add('go'))); setTimeout(() => { feat.src = src; img.remove(); busy = false; }, 950); };
+    const go = () => { box.appendChild(img); requestAnimationFrame(() => requestAnimationFrame(() => img.classList.add('go'))); setTimeout(() => { commit(src); img.remove(); busy = false; }, 950); };
     img.decode ? img.decode().then(go, go) : go();
   };
   let hoverT = 0;
@@ -83,7 +87,7 @@ export function startFx() {
       setTimeout(() => preload(nextSrc()), 1200);
     };
     const start = () => { clearInterval(timer); timer = window.setInterval(tick, 4000); };
-    preload(nextSrc()); start();
+    start();
     const pause = (ms: number) => { pauseUntil = Date.now() + ms; };
     const grid = hero.querySelector('[data-magnet-area]') ?? hero.querySelector('.drag');
     if (fine && grid) {

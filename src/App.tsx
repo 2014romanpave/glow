@@ -15,7 +15,24 @@ const Pill = ({ href, children, light, onClick, fit }: { href: string; children:
     className={`group inline-flex items-center rounded-full text-[13px] transition-colors ${fit ? 'max-w-full gap-1 whitespace-nowrap px-2.5 py-3.5 tracking-normal min-[430px]:gap-3 min-[430px]:px-6 min-[430px]:tracking-wide' : 'px-6 py-3.5 tracking-wide'} ${light ? 'bg-white text-black hover:bg-[#e9e9e9]' : 'bg-black text-white hover:bg-[#222]'}`}>{children}{fit ? <span aria-hidden className="inline-block shrink-0 transition-transform group-hover:translate-x-1">→</span> : <Arrow />}</a>
 );
 const Stack = ({ a, b }: { a: string; b: string }) => <span className="inline-flex flex-col text-[11px] leading-[1.05] tracking-[0.12em] font-semibold"><span>{a}</span><span>{b}</span></span>;
-const Logo = ({ inv }: { inv?: boolean }) => <img src="/img/logo.svg" alt={C.name} width={48} height={53} className={`h-11 w-auto ${inv ? 'invert' : ''}`} />;
+const Logo = ({ inv }: { inv?: boolean }) => <img src="/img/logo.svg" alt={C.name} width={48} height={53} fetchPriority="low" decoding="async" className={`h-11 w-auto ${inv ? 'invert' : ''}`} />;
+
+const HERO_SIZES = '(min-width: 768px) min(28vw, 560px), calc(100vw - 40px)';
+const HERO_AVIF = '/img/coloring/airtouch-800.avif 800w, /img/coloring/airtouch.avif 961w';
+const HERO_WEBP = '/img/coloring/airtouch-800.webp 800w, /img/coloring/airtouch.webp 961w';
+function FeatureImg({ src, alt }: { src: string; alt: string }) {
+  if (src === '/img/coloring/airtouch.webp') return (
+    <picture className="absolute inset-0 block h-full w-full">
+      <source type="image/avif" srcSet={HERO_AVIF} sizes={HERO_SIZES} />
+      <img data-feature src="/img/coloring/airtouch.webp" srcSet={HERO_WEBP} sizes={HERO_SIZES} alt={alt} width={961} height={1200} fetchPriority="high" className="h-full w-full object-cover" />
+    </picture>
+  );
+  return <img data-feature src={src} alt={alt} fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />;
+}
+function HeroThumb({ src, className }: { src: string; className: string }) {
+  const base = src.slice(src.lastIndexOf('/') + 1).replace(/\.webp$/, '');
+  return <picture><source type="image/avif" srcSet={`/img/hero-thumbs/${base}.avif`} /><img src={`/img/hero-thumbs/${base}.webp`} alt="" width={64} height={64} loading="lazy" fetchPriority="low" decoding="async" draggable={false} className={className} /></picture>;
+}
 
 function Header({ lang, page, post }: { lang: Lang; page: Page; post?: string }) {
   const t = DICT[lang];
@@ -34,13 +51,13 @@ function Header({ lang, page, post }: { lang: Lang; page: Page; post?: string })
         <div className="flex items-center gap-5 text-[13px]">
           <a href={alt} hrefLang={other === 'ua' ? 'uk' : 'pl'} className="text-[11px] tracking-[0.15em] text-[#8D8787] hover:text-black">{other === 'ua' ? 'UA' : 'PL'}</a>
           <a href={path(lang, 'contact')} className="hidden xl:inline navl">◦ {t.nav.contact}</a>
-          <button className="xl:hidden" onClick={() => setOpen(true)} aria-label={t.menu}><Stack a="ME" b="NU" /></button>
+          <button className="xl:hidden" onClick={() => setOpen(true)} aria-label={`MENU, ${t.menu}`}><Stack a="ME" b="NU" /></button>
         </div>
       </div>
     </header>
     <div className={`mshade xl:hidden ${open ? 'is-open' : ''}`} onClick={close} aria-hidden />
     <aside className={`mpanel xl:hidden ${open ? 'is-open' : ''}`} aria-hidden={!open} aria-label={t.menu}>
-      <div className="flex h-[72px] items-center justify-between px-6 border-b border-black/10"><a href={path(lang, 'home')} onClick={close} aria-label={C.name}><Logo /></a><button onClick={close} aria-label={t.close}><Stack a="BA" b="CK" /></button></div>
+      <div className="flex h-[72px] items-center justify-between px-6 border-b border-black/10"><a href={path(lang, 'home')} onClick={close} aria-label={C.name}><Logo /></a><button onClick={close} aria-label={`BACK, ${t.close}`}><Stack a="BA" b="CK" /></button></div>
       <nav className="flex flex-1 flex-col gap-1 overflow-y-auto px-6 py-8 font-serif text-[28px] leading-tight">
         <a href={path(lang, 'home')} onClick={close} className={page === 'home' ? 'italic' : ''}>Home</a>
         {[...MENU, 'contact' as Page].map((p, i) => <a key={p} href={path(lang, p)} onClick={close} className={`py-1 ${p === page ? 'italic' : ''}`} style={{ transitionDelay: `${60 + i * 35}ms` }}>{t.nav[p as keyof typeof t.nav]}</a>)}
@@ -65,22 +82,22 @@ function Hero({ lang, imgs, h1, lead, scatter }: { lang: Lang; imgs: string[]; h
       {/* scattered grid (desktop) */}
       {scatter && <div className="absolute inset-0 hidden md:block" data-magnet-area>
         {pics.map((s, i) => { const [x, y, w] = SLOTS[i % SLOTS.length]; return (
-          <button key={s} className="thumb fly absolute" data-swap={s} data-cursor={lang === 'pl' ? 'Zobacz' : 'Дивитись'} data-depth={(0.4 + (i % 4) * 0.25).toFixed(2)}
+          <button key={s} type="button" aria-label={lang === 'pl' ? 'Zobacz' : 'Дивитись'} className="thumb fly absolute" data-swap={s} data-cursor={lang === 'pl' ? 'Zobacz' : 'Дивитись'} data-depth={(0.4 + (i % 4) * 0.25).toFixed(2)}
             style={{ left: `${x}%`, top: `calc(72px + ${y * 0.62}%)`, width: `${w}vw`, ['--d' as string]: `${120 + i * 55}ms` }}>
-            <img src={s} alt="" loading={i < 6 ? 'eager' : 'lazy'} className="aspect-square w-full object-cover" />
+            <img src={s} alt="" loading="lazy" fetchPriority="low" decoding="async" className="aspect-square w-full object-cover" />
           </button>); })}
       </div>}
+      {/* feature photo bridging the split — painted immediately, not behind the fly-in */}
+      <div className="feature lcp absolute left-1/2 z-20 -translate-x-1/2" data-cursor={lang === 'pl' ? 'Zobacz' : 'Дивитись'}>
+        <div className="relative h-full w-full overflow-hidden">
+          <FeatureImg src={imgs[0]} alt={typeof h1 === 'string' ? h1 : C.name} />
+        </div>
+      </div>
       {/* carousel row (service pages, and mobile on home) */}
       <div className={`${scatter ? 'md:hidden' : ''} absolute inset-x-0 top-[84px] z-10`}>
         <div className="drag flex gap-3 overflow-x-auto px-5 md:px-[max(40px,calc((100vw-1440px)/2+40px))] no-sb" data-drag data-cursor={lang === 'pl' ? 'Przeciągnij' : 'Тягніть'}>
-          {imgs.map((s, i) => <button key={s} className="thumb fly shrink-0" data-swap={s} style={{ ['--d' as string]: `${100 + Math.min(i, 10) * 50}ms` }}>
-            <img src={s} alt="" draggable={false} loading={i < 8 ? 'eager' : 'lazy'} className="h-16 w-16 md:h-20 md:w-20 object-cover" /></button>)}
-        </div>
-      </div>
-      {/* feature photo bridging the split */}
-      <div className="feature fly absolute left-1/2 z-20 -translate-x-1/2" style={{ ['--d' as string]: '80ms' }} data-cursor={lang === 'pl' ? 'Zobacz' : 'Дивитись'}>
-        <div className="relative h-full w-full overflow-hidden">
-          <img data-feature src={imgs[0]} alt={typeof h1 === 'string' ? h1 : C.name} fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />
+          {imgs.map((s, i) => <button key={s} type="button" aria-label={lang === 'pl' ? 'Zobacz' : 'Дивитись'} className="thumb fly shrink-0" data-swap={s} style={{ ['--d' as string]: `${100 + Math.min(i, 10) * 50}ms` }}>
+            <img src={s} alt="" draggable={false} loading="lazy" fetchPriority="low" decoding="async" className="h-16 w-16 md:h-20 md:w-20 object-cover" /></button>)}
         </div>
       </div>
       {/* bottom band, inverted */}
@@ -105,20 +122,20 @@ function HomeHero({ lang, imgs }: { lang: Lang; imgs: string[] }) {
   const t = DICT[lang]; const h = t.home;
   const see = lang === 'pl' ? 'Zobacz' : 'Дивитись';
   const cell = (src: string, i: number) => { const z = i < 9 ? LSZ[i] : RSZ[i - 9]; return (
-    <button key={src} className="thumb mg fly block self-start justify-self-start overflow-hidden" data-swap={src} data-cursor={see} data-depth={(0.3 + (i % 4) * 0.2).toFixed(2)} style={{ width: `${z[0]}%`, height: `${z[1]}%`, ['--d' as string]: `${120 + i * 45}ms` }}>
-      <img src={src} alt="" loading="eager" className="h-full w-full object-cover" />
+    <button key={src} type="button" aria-label={see} className="thumb mg fly block self-start justify-self-start overflow-hidden" data-swap={src} data-cursor={see} data-depth={(0.3 + (i % 4) * 0.2).toFixed(2)} style={{ width: `${z[0]}%`, height: `${z[1]}%`, ['--d' as string]: `${120 + i * 45}ms` }}>
+      <picture><source media="(min-width: 768px)" srcSet={src} /><img src={`/img/hero-thumbs/${src.slice(src.lastIndexOf('/') + 1).replace(/\.webp$/, '')}.webp`} alt="" loading="lazy" fetchPriority="low" decoding="async" className="h-full w-full object-cover" /></picture>
     </button>); };
   const salon = h.h1a.split(' ')[0];
   return (
     <section className="hh relative" data-hero>
       <div className="hh-wrap" data-magnet-area>
-        <div className="hh-l">{imgs.slice(1, 10).map((s2, i) => cell(s2, i))}</div>
-        <div className="hh-f fly relative overflow-hidden" style={{ ['--d' as string]: '60ms' }} data-cursor={see}>
-          <img data-feature src={imgs[0]} alt={`${C.name} — Poznań`} fetchPriority="high" className="absolute inset-0 h-full w-full object-cover" />
+        <div className="hh-f lcp relative overflow-hidden" data-cursor={see}>
+          <FeatureImg src={imgs[0]} alt={`${C.name} — Poznań`} />
         </div>
+        <div className="hh-l">{imgs.slice(1, 10).map((s2, i) => cell(s2, i))}</div>
         <div className="hh-r">{imgs.slice(10, 16).map((s2, i) => cell(s2, i + 9))}</div>
         <div className="hh-strip drag no-sb" data-drag>
-          {imgs.slice(1, 13).map((s2) => <button key={s2} className="thumb shrink-0" data-swap={s2}><img src={s2} alt="" draggable={false} className="h-16 w-16 object-cover" /></button>)}
+          {imgs.slice(1, 13).map((s2) => <button key={s2} type="button" aria-label={see} className="thumb shrink-0" data-swap={s2}><HeroThumb src={s2} className="h-16 w-16 object-cover" /></button>)}
         </div>
         <h1 className="hh-h1 fly font-serif text-white" style={{ ['--d' as string]: '300ms' }}>
           <span className="block whitespace-nowrap">{lang === 'pl' ? <span className="font-script inline-block pl-[0.14em] text-[1.15em] leading-none">{salon}</span> : <em className="italic">{salon}</em>} {h.h1a.split(' ').slice(1).join(' ')}</span>
@@ -638,10 +655,10 @@ function Md({ src }: { src: string }) {
   })}</>;
 }
 
-function PostCard({ p, lang, big }: { p: Post; lang: Lang; big?: boolean }) {
+function PostCard({ p, lang, big, eager }: { p: Post; lang: Lang; big?: boolean; eager?: boolean }) {
   const t = p[lang], a = AUTHORS[p.author], b = BLOG[lang];
-  return <a href={postPath(lang, p.slug)} className="group rv block" data-cursor={b.more}>
-    <div className={`overflow-hidden bg-[#eee] ${big ? 'aspect-[4/3] md:aspect-[21/9]' : 'aspect-[4/5]'}`}><CoverPic p={p} wide={!!big} alt={p.coverAlt[lang]} cls="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" /></div>
+  return <a href={postPath(lang, p.slug)} className={`group block ${eager ? 'lcp' : 'rv'}`} data-cursor={b.more}>
+    <div className={`overflow-hidden bg-[#eee] ${big ? 'aspect-[4/3] md:aspect-[21/9]' : 'aspect-[4/5]'}`}><CoverPic p={p} wide={!!big} eager={eager} alt={p.coverAlt[lang]} cls="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" /></div>
     <p className="mt-5 text-[11px] uppercase tracking-[0.2em] text-[#8D8787]">{a.name[lang]} · {fmtDate(p.date, lang)} · {readMin(t)} {b.read}</p>
     <h2 className={`mt-3 font-serif leading-[1.15] [text-wrap:balance] ${big ? 'text-[clamp(24px,6.4vw,30px)] md:text-[clamp(32px,3vw,44px)]' : 'text-[clamp(22px,5.8vw,26px)] md:text-[26px] lg:text-[28px]'}`}>{t.title.split(' | ')[0]}</h2>
     {big && <p className="mt-4 max-w-2xl text-[#8D8787]">{t.lead}</p>}
@@ -675,7 +692,7 @@ function CoverPic({ p, wide, alt, cls, eager }: { p: Post; wide: boolean; alt: s
     {wide && <source media="(min-width: 768px)" type="image/avif" srcSet={s('wide', 'avif')} />}
     {wide && <source media="(min-width: 768px)" type="image/webp" srcSet={s('wide', 'webp')} />}
     <source type="image/avif" srcSet={s(wide ? 'mid' : 'card', 'avif')} />
-    <img src={s(wide ? 'mid' : 'card', 'webp')} alt={alt} loading={eager ? undefined : 'lazy'} fetchPriority={eager ? 'high' : undefined} decoding="async" className={frame} />
+    <img src={s(wide ? 'mid' : 'card', 'webp')} alt={alt} loading={eager ? undefined : 'lazy'} fetchPriority={eager ? 'high' : 'low'} decoding={eager ? 'sync' : 'async'} className={frame} />
   </picture>;
 }
 
@@ -684,7 +701,7 @@ function BlogIndex({ lang }: { lang: Lang }) {
   return <>
     <PageHead eyebrow={b.eyebrow} h1={b.h1} lead={b.lead} />
     <section className="bg-[#F7F7F7] px-5 pb-24 md:px-10 md:pb-32"><div className="mx-auto max-w-[1360px]">
-      {first && <PostCard p={first} lang={lang} big />}
+      {first && <PostCard p={first} lang={lang} big eager />}
       <div className="mt-20 grid gap-x-10 gap-y-16 sm:grid-cols-2 lg:grid-cols-3">{rest.map((p) => <PostCard key={p.slug} p={p} lang={lang} />)}</div>
     </div></section>
   </>;
@@ -755,7 +772,7 @@ function Article({ lang, slug }: { lang: Lang; slug: string }) {
           <p className="fly mt-6 text-[11px] uppercase tracking-[0.2em] text-[#8D8787]" style={{ ['--d' as string]: '120ms' }}>{b.by}: {a.name[lang]} · <time dateTime={p.date}>{fmtDate(p.date, lang)}</time> · {readMin(t)} {b.read}</p>
         </div>
       </header>
-      <div className="bg-[#F7F7F7] px-5 md:px-10"><div className="mx-auto max-w-[1360px]"><div className="fly aspect-[16/10] overflow-hidden bg-[#eee] md:aspect-[21/9]"><CoverPic p={p} wide alt={p.coverAlt[lang]} eager cls="h-full w-full object-cover" /></div></div></div>
+      <div className="bg-[#F7F7F7] px-5 md:px-10"><div className="mx-auto max-w-[1360px]"><div className="lcp aspect-[16/10] overflow-hidden bg-[#eee] md:aspect-[21/9]"><CoverPic p={p} wide alt={p.coverAlt[lang]} eager cls="h-full w-full object-cover" /></div></div></div>
       <div className="bg-[#F7F7F7] px-5 py-16 md:px-10 md:py-24">
         <div className="mx-auto grid max-w-[1360px] gap-14 lg:grid-cols-[minmax(0,1fr)_340px] lg:gap-24">
           <div className="max-w-[760px]">
