@@ -39,8 +39,12 @@ export function startFx() {
   document.querySelectorAll('video.lazy-video').forEach((v) => vio.observe(v));
 
   // scroll reveal
-  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-  document.querySelectorAll('.rv, .reveal-img').forEach((el) => io.observe(el));
+  const mark = (es: IntersectionObserverEntry[], obs: IntersectionObserver) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('on'); obs.unobserve(e.target); } });
+  const io = new IntersectionObserver((es) => mark(es, io), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+  // fully clipped frames report intersectionRatio 0, so a 0.08 threshold never fires and the reveal never starts
+  const ioClip = new IntersectionObserver((es) => mark(es, ioClip), { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+  document.querySelectorAll('.reveal-img').forEach((el) => ioClip.observe(el));
 
   // photo swap with clip-path reveal
   const feat = document.querySelector<HTMLImageElement>('[data-feature]');
