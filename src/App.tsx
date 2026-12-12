@@ -255,8 +255,8 @@ function HomeGallery({ lang }: { lang: Lang }) {
         className={`rounded-full border px-5 py-2.5 text-[13px] transition-colors ${cat === k ? 'border-black bg-black text-white' : 'border-black/20 hover:border-black'}`}>{label(k)}</button>)}
     </div>
     <div key={anim} className="gal-swap columns-2 gap-3 md:columns-4 [&>figure]:mb-3">
-      {imgs.map((s, i) => <figure key={s} className="overflow-hidden break-inside-avoid" style={{ ['--i' as string]: i }} data-cursor={lang === 'pl' ? 'Zobacz' : 'Дивитись'}>
-        <Pic s={s} alt={`${isWork(s) ? wAlt(s, lang) : label(cat)} — GLOW Hair Atelier Poznań ${i + 1}`} cls="w-full cursor-zoom-in transition duration-700 hover:scale-[1.04]" /></figure>)}
+      {imgs.map((s, i) => <figure key={s} className="break-inside-avoid" style={{ ['--i' as string]: i }} data-cursor={lang === 'pl' ? 'Zobacz' : 'Дивитись'}>
+        <div className="zoom"><Pic s={s} alt={`${isWork(s) ? wAlt(s, lang) : label(cat)} — GLOW Hair Atelier Poznań ${i + 1}`} cls="w-full cursor-zoom-in" /></div></figure>)}
     </div>
     {cat !== 'all' && <div className="mt-8"><a href={path(lang, cat as Page)} className="navl text-[13px]">{lang === 'pl' ? 'Zobacz więcej' : 'Дивитись більше'} →</a></div>}
   </>;
@@ -264,8 +264,8 @@ function HomeGallery({ lang }: { lang: Lang }) {
 
 function Gallery({ imgs, alt, lang }: { imgs: string[]; alt: string; lang: Lang }) {
   return <div className="columns-2 gap-3 md:columns-4 [&>figure]:mb-3">
-    {imgs.map((s, i) => <figure key={s} className="rv reveal-img overflow-hidden break-inside-avoid" data-cursor={lang === 'pl' ? 'Zobacz' : 'Дивитись'}>
-      <Pic s={s} alt={`${isWork(s) ? wAlt(s, lang) + ' — GLOW Hair Atelier Poznań' : alt} ${i + 1}`} cls="w-full cursor-zoom-in transition duration-700 hover:scale-[1.04]" /></figure>)}
+    {imgs.map((s, i) => <figure key={s} className="rv reveal-img break-inside-avoid" data-cursor={lang === 'pl' ? 'Zobacz' : 'Дивитись'}>
+      <div className="zoom"><Pic s={s} alt={`${isWork(s) ? wAlt(s, lang) + ' — GLOW Hair Atelier Poznań' : alt} ${i + 1}`} cls="w-full cursor-zoom-in" /></div></figure>)}
   </div>;
 }
 
@@ -286,7 +286,7 @@ function Home({ lang }: { lang: Lang }) {
       <div className="mb-14 flex flex-wrap items-end justify-between gap-6"><div><Eyebrow>{h.eyebrow}</Eyebrow><H2><em>{h.topT}</em></H2></div><div className="rv"><Badge lang={lang} /></div></div>
       <div className="grid gap-10 md:grid-cols-3">
         {h.top.map((s, i) => <a key={s.p} href={path(lang, s.p as Page)} className="rv group" style={{ ['--d' as string]: `${i * 120}ms` }} data-cursor={t.more}>
-          <div className="reveal-img aspect-[4/5] overflow-hidden"><img src={s.img} alt={s.t} loading="lazy" className="h-full w-full object-cover transition duration-[1.2s] ease-out group-hover:scale-105" /></div>
+          <div className="reveal-img zoom zoom-card aspect-[4/5]"><img src={s.img} alt={s.t} loading="lazy" className="h-full w-full object-cover" /></div>
           <div className="mt-6 flex items-baseline justify-between"><h3 className="font-serif text-3xl">{s.t}</h3><span className="font-serif italic text-[#8D8787]">0{i + 1}</span></div>
           <p className="mt-3 text-sm leading-relaxed text-[#8D8787]">{s.d}</p>
           <span className="navl mt-5 inline-block text-[13px]">{t.more} →</span>
@@ -658,7 +658,7 @@ function Md({ src }: { src: string }) {
 function PostCard({ p, lang, big, eager }: { p: Post; lang: Lang; big?: boolean; eager?: boolean }) {
   const t = p[lang], a = AUTHORS[p.author], b = BLOG[lang];
   return <a href={postPath(lang, p.slug)} className={`group block ${eager ? 'lcp' : 'rv'}`} data-cursor={b.more}>
-    <div className={`overflow-hidden bg-[#eee] ${big ? 'aspect-[4/3] md:aspect-[21/9]' : 'aspect-[4/5]'}`}><CoverPic p={p} wide={!!big} eager={eager} alt={p.coverAlt[lang]} cls="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" /></div>
+    <div className={`zoom zoom-cover bg-[#eee] ${big ? 'aspect-[4/3] md:aspect-[21/9]' : 'aspect-[4/5]'}`}><CoverPic p={p} wide={!!big} eager={eager} alt={p.coverAlt[lang]} cls="h-full w-full object-cover" /></div>
     <p className="mt-5 text-[11px] uppercase tracking-[0.2em] text-[#8D8787]">{a.name[lang]} · {fmtDate(p.date, lang)} · {readMin(t)} {b.read}</p>
     <h2 className={`mt-3 font-serif leading-[1.15] [text-wrap:balance] ${big ? 'text-[clamp(24px,6.4vw,30px)] md:text-[clamp(32px,3vw,44px)]' : 'text-[clamp(22px,5.8vw,26px)] md:text-[26px] lg:text-[28px]'}`}>{t.title.split(' | ')[0]}</h2>
     {big && <p className="mt-4 max-w-2xl text-[#8D8787]">{t.lead}</p>}
@@ -674,7 +674,7 @@ function HomeBlog({ lang }: { lang: Lang }) {
       <a href={path(lang, 'blog')} className="rv navl text-[13px]">{ua ? 'Усі статті' : 'Wszystkie artykuły'} →</a>
     </div>
     <div className="grid gap-x-10 gap-y-16 md:grid-cols-3">{POSTS.slice(0, 3).map((p) => { const t = p[lang]; return <article key={p.slug} className="rv group">
-      <a href={postPath(lang, p.slug)} tabIndex={-1} aria-hidden className="block overflow-hidden bg-[#eee] aspect-[4/5]"><CoverPic p={p} wide={false} alt="" cls="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" /></a>
+      <a href={postPath(lang, p.slug)} tabIndex={-1} aria-hidden className="zoom zoom-cover block bg-[#eee] aspect-[4/5]"><CoverPic p={p} wide={false} alt="" cls="h-full w-full object-cover" /></a>
       <p className="mt-5 text-[11px] uppercase tracking-[0.2em] text-[#8D8787]">{AUTHORS[p.author].name[lang]} · {readMin(t)} {b.read}</p>
       <h3 className="mt-3 font-serif text-[clamp(22px,5.8vw,26px)] leading-[1.18] [text-wrap:balance] lg:text-[28px]"><a href={postPath(lang, p.slug)} className="hover:underline decoration-1 underline-offset-4">{t.title.split(' | ')[0]}</a></h3>
       <p className="mt-3 line-clamp-3 text-[15px] leading-relaxed text-[#555]">{t.lead}</p>
