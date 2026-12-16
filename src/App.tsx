@@ -340,10 +340,13 @@ function WaitForm({ lang, mode = 'hair', vikaId = null, onMode, onVika }: { lang
   const [st, setSt] = useState<'idle' | 'sending' | 'ok' | 'err' | 'invalid' | 'rate' | 'need'>('idle');
   const [sentTo, setSentTo] = useState<'ola' | 'vika'>('ola');
   const [bad, setBad] = useState<string[]>([]);
+  // When this form instance was shown (either language, either master). 0 during prerender so the HTML stays stable.
+  const [shownAt, setShownAt] = useState(() => (typeof window === 'undefined' ? 0 : Date.now()));
+  useEffect(() => { setShownAt((t) => t || Date.now()); }, []);
   const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     const fd = new FormData(e.currentTarget);
-    const body: Record<string, unknown> = { ...Object.fromEntries(fd), consent: fd.get('consent') === 'on', lang, page: location.pathname };
+    const body: Record<string, unknown> = { ...Object.fromEntries(fd), consent: fd.get('consent') === 'on', lang, page: location.pathname, shown: shownAt };
     const miss = (['name', 'phone'] as const).filter((n) => !String(fd.get(n) || '').trim()) as string[];
     if (!body.consent) miss.push('consent');
     if (makeup && !picked) { setBad(miss); setSt('need'); return; }
