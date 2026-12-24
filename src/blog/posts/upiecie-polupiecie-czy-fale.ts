@@ -4,12 +4,12 @@ const post: Post = {
   slug: 'upiecie-polupiecie-czy-fale',
   date: '2026-12-19',
   author: 'wiktoria',
-  cover: '/img/blog/upiecie-polupiecie-card.webp',
-  coverBase: '/img/blog/upiecie-polupiecie',
-  ogImage: '/img/blog/upiecie-polupiecie-og.jpg',
+  cover: '/img/blog/upiecie-polupiecie-2-card.webp',
+  coverBase: '/img/blog/upiecie-polupiecie-2',
+  ogImage: '/img/blog/upiecie-polupiecie-2-og.jpg',
   coverAlt: {
-    pl: 'Upięcie wieczorowe wykonane przez Wiktorię — GLOW Hair Atelier Poznań',
-    ua: 'Вечірня зачіска від Вікторії — GLOW Hair Atelier Познань',
+    pl: 'Półupięcie z kokiem i miękkimi falami na ciemnych włosach — GLOW Hair Atelier Poznań',
+    ua: 'Напівзібрана зачіска з пучком і м’якими хвилями на темному волоссі — GLOW Hair Atelier Познань',
   },
   related: ['makijaz-sylwestrowy', 'makijaz-slubny-poznan'],
   pl: {
@@ -80,7 +80,11 @@ Czy upięcie będzie ciągnąć albo boleć po kilku godzinach? Dobrze zbudowane
 
 Czy potrzebuję fryzury próbnej? Na wesele jako panna młoda zdecydowanie warto zrobić próbę razem z makijażem. Na studniówkę, sylwestra czy rodzinne przyjęcie zwykle wystarcza krótka konsultacja i zdjęcie sukienki przed wizytą.
 
-Co zrobić, jeśli w dniu wyjścia pada deszcz albo jest duża wilgoć? Wtedy najbezpieczniejszym wyborem jest upięcie albo dobrze utrwalone półupięcie. Jeśli bardzo zależy Ci na falach, uprzedź mnie wcześniej — dobierzemy mocniejszą bazę i formę, która lepiej zniesie zmianę pogody.`,
+Co zrobić, jeśli w dniu wyjścia pada deszcz albo jest duża wilgoć? Wtedy najbezpieczniejszym wyborem jest upięcie albo dobrze utrwalone półupięcie. Jeśli bardzo zależy Ci na falach, uprzedź mnie wcześniej — dobierzemy mocniejszą bazę i formę, która lepiej zniesie zmianę pogody.
+
+## Co zrobić najpierw: makijaż czy fryzurę?
+
+Zdecydowanie polecam wykonać fryzurę już po makijażu. Podczas wykonywania makijażu na twarz nakładane są produkty o kremowych, wilgotnych teksturach, co może spowodować, że pasma przy twarzy lub grzywka stracą swój kształt i trwałość. W takim przypadku fryzura nie będzie już wyglądać świeżo.`,
   },
   ua: {
     title: 'Пучок, напівзібрана чи хвилі — яку зачіску обрати | Блог GLOW',
@@ -150,7 +154,11 @@ Co zrobić, jeśli w dniu wyjścia pada deszcz albo jest duża wilgoć? Wtedy na
 
 Чи потрібна пробна зачіска? Для нареченої на весілля проба разом із макіяжем справді дуже корисна. Для випускного, новорічної вечірки чи сімейного свята зазвичай достатньо короткої консультації та фото сукні.
 
-Що робити, якщо в день події дощ або висока вологість? У таку погоду найнадійніший вибір — пучок або добре зафіксована напівзібрана зачіска. Якщо дуже хочеться саме хвилі, попередьте мене заздалегідь — підберемо міцнішу базу й форму, яка краще витримає вологу.`,
+Що робити, якщо в день події дощ або висока вологість? У таку погоду найнадійніший вибір — пучок або добре зафіксована напівзібрана зачіска. Якщо дуже хочеться саме хвилі, попередьте мене заздалегідь — підберемо міцнішу базу й форму, яка краще витримає вологу.
+
+## Що робити спочатку: макіяж чи зачіску?
+
+Однозначно раджу робити зачіску вже після макіяжу. Під час нанесення макіяжу на обличчя використовуються засоби з кремовими, вологими текстурами, через що пасма біля обличчя або чубчик можуть втратити форму та стійкість. У такому разі зачіска вже не виглядатиме свіжою.`,
   },
 };
 
